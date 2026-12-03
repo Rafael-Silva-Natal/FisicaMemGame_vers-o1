@@ -228,7 +228,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 function redirecionar1() {
   console.log("redirecionar1: Navigating to fase2.html");
-  window.location.href = "../fase2/fase2.html";
+  window.location.href = "../fase3/fase3.html";
 }
 function redirecionar2() {
   console.log("redirecionar2: Navigating to estudar.html");

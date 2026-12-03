@@ -228,7 +228,7 @@ if (botao2) {
 
 function redirecionar1() {
 console.log("redirecionar1: Navigating to fase2.html");
-window.location.href = "../fase8/PaginaFinal.html";
+window.location.href = "../fase4/PaginaFinal.html";
 }
 function redirecionar2() {
 console.log("redirecionar2: Navigating to estudar.html");
